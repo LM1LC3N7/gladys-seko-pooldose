@@ -84,5 +84,4 @@ the multi-arch image to GHCR and publishes the GitHub Release. The
 
 Apache-2.0 (see [LICENSE](LICENSE)); the ported logic and the mapping files
 are MIT (python-pooldose), see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
-SEKO and PoolDose are trademarks of their owners; this project is not
-affiliated with SEKO.
+SEKO, PoolDose and the SEKO logo are trademarks of their respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by SEKO.

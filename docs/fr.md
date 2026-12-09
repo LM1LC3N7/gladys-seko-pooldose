@@ -130,5 +130,4 @@ pour les valeurs. Le modèle et le micrologiciel sont relus toutes les 6 heures
   quels.
 - Voir `THIRD_PARTY_NOTICES.md`.
 
-SEKO et PoolDose sont des marques de leurs propriétaires ; ce projet est sans
-lien avec SEKO.
+SEKO, PoolDose et le logo SEKO sont des marques de leur titulaire. Cette intégration est non officielle, sans lien avec SEKO ni approuvée par SEKO.

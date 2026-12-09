@@ -125,5 +125,4 @@ firmware update), and by the **Test the connection** button.
   are.
 - See `THIRD_PARTY_NOTICES.md`.
 
-SEKO and PoolDose are trademarks of their owners; this project is not
-affiliated with SEKO.
+SEKO, PoolDose and the SEKO logo are trademarks of their respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by SEKO.

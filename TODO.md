@@ -92,3 +92,4 @@ up to date at the end of every milestone.
   60 s by default), the identity every 6 h.
 - **The address is a host name or an IP only**: a path, a port, a user or a
   space is refused before any request; the port is its own field.
+- Logo (2026-12-09): official, header of seko.com (img/nav/logo-dark.png); terms (seko.com/global/site/terms-and-conditions) have only a general site-content clause, no logo rule; holder NOT named as trademark owner (site only says it is provided by SEKO GROUP), so "their respective owner".
